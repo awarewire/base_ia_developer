@@ -1,0 +1,10 @@
+spring:
+  data:
+    mongodb:
+      uri: mongodb://localhost:27017/awarebooks
+      database: awarebooks
+
+logging:
+  level:
+    "[org.springframework.data.mongodb]": INFO
+

@@ -1,0 +1,9 @@
+description = "Dependency map: which Service is used by each Controller"
+prompt = """
+Get the source code of controllers and services:
+1{git ls-files "src/main/java/com/mitocode/**/controller/*.java" | xargs -I{} sh -c 'echo "---"; echo {}; sed -n "1,200p" {}'}
+!{git ls-files "src/main/java/com/mitocode/**/service/*.java" "src/main/java/com/mitocode/**/service/**/*.java" 2>/dev/null | xargs -I{} sh -c 'echo "---"; echo {}; sed -n "1,200p" {}'}
+
+Analyze the injections (@Autowired or constructor injection) and build a table:
+Controller | Services used | Observations (scope, duplicates, etc.)
+"""

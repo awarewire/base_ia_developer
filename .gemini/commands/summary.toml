@@ -1,0 +1,4 @@
+description = "Summarize the contents of a file"
+prompt = """
+Requests the path to a text file and generates a clear, 3-sentence summary of its contents.
+"""

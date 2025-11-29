@@ -1,0 +1,14 @@
+{
+  "project": "aware-books",
+  "language": "en-US",
+  "paths": {
+    "backendControllers": "src/main/java/com/awarewire/controller",
+    "backendModels": "src/main/java/com/awarewire/model",
+    "frontendRoot": "frontend/aware-books-ui",
+    "prompts": "prompts"
+  },
+  "defaults": {
+    "apiUrl": "http://localhost:8080",
+    "style": "scss"
+  }
+}
